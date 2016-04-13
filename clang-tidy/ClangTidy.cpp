@@ -58,7 +58,14 @@ static const StringRef StaticAnalyzerChecks[] = {
 #define GET_CHECKERS
 #define CHECKER(FULLNAME, CLASS, DESCFILE, HELPTEXT, GROUPINDEX, HIDDEN)       \
   FULLNAME,
-#include "../../../lib/StaticAnalyzer/Checkers/Checkers.inc"
+#ifdef ANDROID
+  // Android build rules put .inc file in the module output intermediates directory.
+  // We proposed an upstream change to do without relative path like this.
+  // https://llvm.org/bugs/show_bug.cgi?id=27355
+  #include "Checkers.inc"
+#else
+  #include "../../../lib/StaticAnalyzer/Checkers/Checkers.inc"
+#endif
 #undef CHECKER
 #undef GET_CHECKERS
 };
