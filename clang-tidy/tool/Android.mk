@@ -1,0 +1,57 @@
+LOCAL_PATH:= $(call my-dir)
+
+include $(CLEAR_VARS)
+
+LOCAL_MODULE := clang-tidy
+LOCAL_MODULE_CLASS := EXECUTABLES
+
+include $(LOCAL_PATH)/../Android.common.mk
+
+LOCAL_SRC_FILES := \
+  ClangTidyMain.cpp \
+
+LOCAL_GROUP_STATIC_LIBRARIES := true
+
+LOCAL_STATIC_LIBRARIES := \
+  libLLVMAnalysis \
+  libLLVMAsmParser \
+  libLLVMBitReader \
+  libLLVMCodeGen \
+  libLLVMCore \
+  libLLVMMC \
+  libLLVMMCParser \
+  libLLVMOption \
+  libLLVMScalarOpts \
+  libLLVMSupport \
+  libLLVMTarget \
+  libclangAST \
+  libclangASTMatchers \
+  libclangAnalysis \
+  libclangBasic \
+  libclangCodeGen \
+  libclangDriver \
+  libclangEdit \
+  libclangFrontend \
+  libclangFrontendTool \
+  libclangLex \
+  libclangParse \
+  libclangRewrite \
+  libclangRewriteFrontend \
+  libclangSema \
+  libclangSerialization \
+  libclangStaticAnalyzerCheckers \
+  libclangStaticAnalyzerCore \
+  libclangStaticAnalyzerFrontend \
+  libclangTidy \
+  libclangTidyCERTModule \
+  libclangTidyCppCoreGuidelinesModule \
+  libclangTidyGoogleModule \
+  libclangTidyLLVMModule \
+  libclangTidyMiscModule \
+  libclangTidyModernizeModule \
+  libclangTidyReadabilityModule \
+  libclangTidyUtils \
+  libclangTooling \
+  libclangToolingCore \
+
+include $(BUILD_HOST_EXECUTABLE)
