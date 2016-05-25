@@ -9,6 +9,8 @@ include $(LOCAL_PATH)/../Android.common.mk
 
 LOCAL_SRC_FILES := \
   CERTTidyModule.cpp \
+  CommandProcessorCheck.cpp \
+  FloatLoopCounter.cpp \
   SetLongJmpCheck.cpp \
   StaticObjectExceptionCheck.cpp \
   ThrownExceptionTypeCheck.cpp \

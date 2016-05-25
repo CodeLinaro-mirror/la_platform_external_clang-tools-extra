@@ -18,7 +18,9 @@ LOCAL_SRC_FILES := \
   NamedParameterCheck.cpp \
   NamespaceCommentCheck.cpp \
   ReadabilityTidyModule.cpp \
+  RedundantControlFlowCheck.cpp \
   RedundantStringCStrCheck.cpp \
+  RedundantStringInitCheck.cpp \
   RedundantSmartptrGetCheck.cpp \
   SimplifyBooleanExprCheck.cpp \
   UniqueptrDeleteReleaseCheck.cpp \

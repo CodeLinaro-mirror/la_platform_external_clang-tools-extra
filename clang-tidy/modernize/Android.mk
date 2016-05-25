@@ -8,11 +8,13 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 include $(LOCAL_PATH)/../Android.common.mk
 
 LOCAL_SRC_FILES := \
+  DeprecatedHeadersCheck.cpp \
   LoopConvertCheck.cpp \
   LoopConvertUtils.cpp \
   MakeUniqueCheck.cpp \
   ModernizeTidyModule.cpp \
   PassByValueCheck.cpp \
+  RawStringLiteralCheck.cpp \
   RedundantVoidArgCheck.cpp \
   ReplaceAutoPtrCheck.cpp \
   ShrinkToFitCheck.cpp \

@@ -8,9 +8,13 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 include $(LOCAL_PATH)/../Android.common.mk
 
 LOCAL_SRC_FILES := \
+  DeclRefExprUtils.cpp \
+  FixItHintUtils.cpp \
+  HeaderFileExtensionsUtils.cpp \
   HeaderGuard.cpp \
   IncludeInserter.cpp \
   IncludeSorter.cpp \
+  LexerUtils.cpp \
   TypeTraits.cpp \
 
 LOCAL_STATIC_LIBRARIES := \

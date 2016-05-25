@@ -12,11 +12,15 @@ LOCAL_SRC_FILES := \
   AssertSideEffectCheck.cpp \
   AssignOperatorSignatureCheck.cpp \
   BoolPointerImplicitConversionCheck.cpp \
+  DefinitionsInHeadersCheck.cpp \
+  ForwardDeclarationNamespaceCheck.cpp \
   InaccurateEraseCheck.cpp \
+  IncorrectRoundings.cpp \
   InefficientAlgorithmCheck.cpp \
   MacroParenthesesCheck.cpp \
   MacroRepeatedSideEffectsCheck.cpp \
   MiscTidyModule.cpp \
+  MisplacedWideningCastCheck.cpp \
   MoveConstantArgumentCheck.cpp \
   MoveConstructorInitCheck.cpp \
   NewDeleteOverloadsCheck.cpp \
@@ -25,13 +29,15 @@ LOCAL_SRC_FILES := \
   SizeofContainerCheck.cpp \
   StaticAssertCheck.cpp \
   StringIntegerAssignmentCheck.cpp \
+  SuspiciousSemicolonCheck.cpp \
   SwappedArgumentsCheck.cpp \
   ThrowByValueCatchByReferenceCheck.cpp \
   UndelegatedConstructor.cpp \
+  UniqueptrResetReleaseCheck.cpp \
   UnusedAliasDeclsCheck.cpp \
   UnusedParametersCheck.cpp \
   UnusedRAIICheck.cpp \
-  UniqueptrResetReleaseCheck.cpp \
+  VirtualNearMissCheck.cpp \
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \

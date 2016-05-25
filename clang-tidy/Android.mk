@@ -60,6 +60,7 @@ subdirs := $(addprefix $(LOCAL_PATH)/,$(addsuffix /Android.mk, \
   llvm \
   misc \
   modernize \
+  performance \
   readability \
   tool \
   utils \
