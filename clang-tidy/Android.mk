@@ -54,6 +54,7 @@ include $(CLANG_TBLGEN_RULES_MK)
 include $(BUILD_HOST_STATIC_LIBRARY)
 
 subdirs := $(addprefix $(LOCAL_PATH)/,$(addsuffix /Android.mk, \
+  boost \
   cert \
   cppcoreguidelines \
   google \

@@ -7,20 +7,7 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 
 include $(LOCAL_PATH)/../Android.common.mk
 
-LOCAL_SRC_FILES := \
-  AvoidCStyleCastsCheck.cpp \
-  ExplicitConstructorCheck.cpp \
-  ExplicitMakePairCheck.cpp \
-  GlobalNamesInHeadersCheck.cpp \
-  GoogleTidyModule.cpp \
-  IntegerTypesCheck.cpp \
-  MemsetZeroLengthCheck.cpp \
-  NonConstReferences.cpp \
-  OverloadedUnaryAndCheck.cpp \
-  StringReferenceMemberCheck.cpp \
-  TodoCommentCheck.cpp \
-  UnnamedNamespaceInHeaderCheck.cpp \
-  UsingNamespaceDirectiveCheck.cpp \
+LOCAL_SRC_FILES := $(sort $(notdir $(wildcard $(LOCAL_PATH)/*.cpp)))
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \

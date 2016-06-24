@@ -44,6 +44,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangStaticAnalyzerCore \
   libclangStaticAnalyzerFrontend \
   libclangTidy \
+  libclangTidyBoost \
   libclangTidyCERTModule \
   libclangTidyCppCoreGuidelinesModule \
   libclangTidyGoogleModule \

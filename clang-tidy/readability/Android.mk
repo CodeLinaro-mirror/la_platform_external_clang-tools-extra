@@ -7,23 +7,7 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 
 include $(LOCAL_PATH)/../Android.common.mk
 
-LOCAL_SRC_FILES := \
-  BracesAroundStatementsCheck.cpp \
-  ContainerSizeEmptyCheck.cpp \
-  ElseAfterReturnCheck.cpp \
-  FunctionSizeCheck.cpp \
-  IdentifierNamingCheck.cpp \
-  ImplicitBoolCastCheck.cpp \
-  InconsistentDeclarationParameterNameCheck.cpp \
-  NamedParameterCheck.cpp \
-  NamespaceCommentCheck.cpp \
-  ReadabilityTidyModule.cpp \
-  RedundantControlFlowCheck.cpp \
-  RedundantStringCStrCheck.cpp \
-  RedundantStringInitCheck.cpp \
-  RedundantSmartptrGetCheck.cpp \
-  SimplifyBooleanExprCheck.cpp \
-  UniqueptrDeleteReleaseCheck.cpp \
+LOCAL_SRC_FILES := $(sort $(notdir $(wildcard $(LOCAL_PATH)/*.cpp)))
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \

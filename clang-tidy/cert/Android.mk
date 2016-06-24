@@ -7,14 +7,7 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 
 include $(LOCAL_PATH)/../Android.common.mk
 
-LOCAL_SRC_FILES := \
-  CERTTidyModule.cpp \
-  CommandProcessorCheck.cpp \
-  FloatLoopCounter.cpp \
-  SetLongJmpCheck.cpp \
-  StaticObjectExceptionCheck.cpp \
-  ThrownExceptionTypeCheck.cpp \
-  VariadicFunctionDefCheck.cpp \
+LOCAL_SRC_FILES := $(sort $(notdir $(wildcard $(LOCAL_PATH)/*.cpp)))
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \

@@ -7,12 +7,7 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 
 include $(LOCAL_PATH)/../Android.common.mk
 
-LOCAL_SRC_FILES := \
-  FasterStringFindCheck.cpp \
-  ForRangeCopyCheck.cpp \
-  ImplicitCastInLoopCheck.cpp \
-  PerformanceTidyModule.cpp \
-  UnnecessaryCopyInitialization.cpp \
+LOCAL_SRC_FILES := $(sort $(notdir $(wildcard $(LOCAL_PATH)/*.cpp)))
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \

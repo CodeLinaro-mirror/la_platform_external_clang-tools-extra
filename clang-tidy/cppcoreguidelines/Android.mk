@@ -7,18 +7,7 @@ LOCAL_MODULE_CLASS := STATIC_LIBRARIES
 
 include $(LOCAL_PATH)/../Android.common.mk
 
-LOCAL_SRC_FILES := \
-  CppCoreGuidelinesTidyModule.cpp \
-  ProBoundsArrayToPointerDecayCheck.cpp \
-  ProBoundsConstantArrayIndexCheck.cpp \
-  ProBoundsPointerArithmeticCheck.cpp \
-  ProTypeConstCastCheck.cpp \
-  ProTypeCstyleCastCheck.cpp \
-  ProTypeMemberInitCheck.cpp \
-  ProTypeReinterpretCastCheck.cpp \
-  ProTypeStaticCastDowncastCheck.cpp \
-  ProTypeUnionAccessCheck.cpp \
-  ProTypeVarargCheck.cpp \
+LOCAL_SRC_FILES := $(sort $(notdir $(wildcard $(LOCAL_PATH)/*.cpp)))
 
 LOCAL_STATIC_LIBRARIES := \
   libclangAST \
