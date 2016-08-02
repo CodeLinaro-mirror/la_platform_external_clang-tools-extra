@@ -41,6 +41,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangSema \
   libclangSerialization \
   libclangStaticAnalyzerCheckers \
+  libclangStaticAnalyzerMPIChecker \
   libclangStaticAnalyzerCore \
   libclangStaticAnalyzerFrontend \
   libclangTidy \
