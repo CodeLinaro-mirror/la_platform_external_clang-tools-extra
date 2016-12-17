@@ -21,6 +21,7 @@ LOCAL_STATIC_LIBRARIES := \
   libLLVMMC \
   libLLVMMCParser \
   libLLVMOption \
+  libLLVMPasses \
   libLLVMProfileData \
   libLLVMScalarOpts \
   libLLVMSupport \
@@ -32,6 +33,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangCodeGen \
   libclangDriver \
   libclangEdit \
+  libclangFormat \
   libclangFrontend \
   libclangFrontendTool \
   libclangLex \
@@ -51,6 +53,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangTidyGoogleModule \
   libclangTidyLLVMModule \
   libclangTidyMiscModule \
+  libclangTidyMPIModule \
   libclangTidyModernizeModule \
   libclangTidyPerformanceModule \
   libclangTidyReadabilityModule \

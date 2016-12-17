@@ -32,6 +32,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangAST \
   libclangASTMatchers \
   libclangBasic \
+  libclangFormat \
   libclangFrontend \
   libclangLex \
   libclangRewrite \
@@ -60,6 +61,7 @@ subdirs := $(addprefix $(LOCAL_PATH)/,$(addsuffix /Android.mk, \
   google \
   llvm \
   misc \
+  mpi \
   modernize \
   performance \
   readability \
