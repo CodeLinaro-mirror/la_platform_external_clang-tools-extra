@@ -59,6 +59,7 @@ subdirs := $(addprefix $(LOCAL_PATH)/,$(addsuffix /Android.mk, \
   cert \
   cppcoreguidelines \
   google \
+  hicpp \
   llvm \
   misc \
   mpi \

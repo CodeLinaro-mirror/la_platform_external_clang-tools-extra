@@ -51,6 +51,7 @@ LOCAL_STATIC_LIBRARIES := \
   libclangTidyCERTModule \
   libclangTidyCppCoreGuidelinesModule \
   libclangTidyGoogleModule \
+  libclangTidyHicppModule \
   libclangTidyLLVMModule \
   libclangTidyMiscModule \
   libclangTidyMPIModule \
